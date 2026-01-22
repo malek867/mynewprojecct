@@ -1,0 +1,2 @@
+# mynewprojecct
+Python automation tool
